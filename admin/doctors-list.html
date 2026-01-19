@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar p-3">
+  <h4 class="fw-bold mb-4 text-primary">Hinton</h4>
+  <ul class="nav flex-column">
+    <li class="nav-item">
+      <a class="nav-link active" href="index.html"><i class="bi bi-speedometer2 me-2"></i> Doctors Dashboard</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="doctors-list.html"><i class="bi bi-person-lines-fill me-2"></i> Doctors List</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="doctors-card.html"><i class="bi bi-card-list me-2"></i> Doctors Card</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="doctor-profile.html"><i class="bi bi-person me-2"></i> Doctor Profile</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="add-doctors.html"><i class="bi bi-plus-circle me-2"></i> Add Doctor</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="edit-doctors.html"><i class="bi bi-pencil-square me-2"></i> Edit Doctor</a>
+    </li>
+  </ul>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+  <!-- Topbar -->
+  <div class="topbar d-flex justify-content-between align-items-center mb-4">
+    <input type="text" class="form-control w-50" placeholder="Search here...">
+    <div>
+      <i class="bi bi-bell fs-5 me-3"></i>
+      <img src="images/sachin.jpg" class="rounded-circle" id="pimg" alt="">
+      <span class="ms-2 fw-semibold">Admin</span>
+    </div>
+  </div>
+
+  
+ <!-- Doctors List Main Content -->
+<div class="container-fluid">
+
+  <!-- Page Title -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 class="fw-bold">Doctors List</h4>
+    <button class="btn btn-primary px-4">Add Doctor</button>
+  </div>
+
+  <!-- Card -->
+  <div class="card border-0 shadow-sm rounded-4">
+    <div class="card-body">
+
+      <!-- Filter Row -->
+      <div class="row mb-3 align-items-center">
+        <div class="col-md-6">
+          <span class="me-2">Displays</span>
+          <select class="form-select d-inline-block w-auto">
+            <option>8</option>
+            <option>10</option>
+            <option>20</option>
+          </select>
+          <span class="ms-2">Records Per Page</span>
+        </div>
+
+        <div class="col-md-6 text-end">
+          <span class="me-2">Search:</span>
+          <input type="text" class="form-control d-inline-block w-50">
+        </div>
+      </div>
+
+      <!-- Doctors Table -->
+      <div class="table-responsive">
+        <table class="table align-middle">
+          <thead class="table-light">
+            <tr>
+              <th>ID</th>
+              <th>Doctor Name</th>
+              <th>Specialization</th>
+              <th>Contact Number</th>
+              <th>Availability</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>
+                <img src="images/sachin.jpg" class="rounded-circle me-2" id="pimg">
+                name
+              </td>
+              <td>Therapist</td>
+              <td>9151512309</td>
+              <td>Sunday – Friday : 10:00am - 02:00pm</td>
+              <td>Downtown Medical</td>
+            </tr>
+
+            
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

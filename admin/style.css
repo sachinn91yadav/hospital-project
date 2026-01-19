@@ -1,0 +1,50 @@
+body{
+      background:#f5f7fb;
+    }
+    .sidebar{
+      width:260px;
+      min-height:100vh;
+      background:#ffffff;
+      position:fixed;
+      left:0;
+      top:0;
+      border-right:1px solid #eee;
+    }
+    .sidebar .nav-link{
+      color:#555;
+      font-weight:500;
+      margin:4px 0;
+      border-radius:8px;
+    }
+    .sidebar .nav-link.active,
+    .sidebar .nav-link:hover{
+      background:#2f6bff;
+      color:#fff;
+    }
+    .main{
+      margin-left:260px;
+      padding:20px;
+    }
+    .topbar{
+      background:#fff;
+      padding:15px 20px;
+      border-radius:12px;
+    }
+    .doctor-card{
+      background:linear-gradient(135deg,#041858,#062a8f);
+      color:#fff;
+      border-radius:16px;
+      padding:30px;
+    }
+    .stat-card{
+      border-radius:16px;
+      padding:25px;
+      color:#000;
+    }
+    .pink{background:#f3c6ff;}
+    .yellow{background:#f4df6b;}
+    
+    #pimg{
+        height:50px;
+        width:50px;
+    }
