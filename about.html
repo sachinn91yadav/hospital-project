@@ -4,13 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Medical Home</title>
-
-<!-- Bootstrap CSS -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<!-- Bootstrap Icons -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-
-<!-- Custom CSS -->
 <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,7 +13,7 @@
 <!-- header -->
 <nav class="navbar navbar-expand-lg bg-white shadow-sm">
   <div class="container">
-    <a class="navbar-brand fw-bold text-success" href="#">Hinton</a>
+    <a class="navbar-brand fw-bold text-success" href="index.html">UNITY</a>
 
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
       <span class="navbar-toggler-icon"></span>
@@ -28,17 +23,25 @@
       <ul class="navbar-nav mx-auto gap-3">
         <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Doctors</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="">Pages</a>
+          <ul class="dropdown-menu">
+            <li><a href="appointment-booking.html">Appointment-Booking</a></li>
+            <li><a href="online-payment.html">Online-Payment</a></li>
+            <li><a href="faq.html">Faq</a></li>
+            <li><a href="top-specialization.html">Top-Specialization</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="doctors-list.html">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
 
       <div class="d-flex align-items-center gap-3">
-        <a href="#" class="fw-semibold text-dark text-decoration-none">
+        <a href="login.html" class="fw-semibold text-dark text-decoration-none">
           <i class="bi bi-person"></i> Login/Register
         </a>
-        <a href="#" class="btn btn-appointment">
+        <a href="appointment-booking.html" class="btn btn-appointment">
           Make An Appointment →
         </a>
       </div>
@@ -105,87 +108,68 @@
 </section>
 
 <section class="abt-section">
-  <div class="abt-container">
+  <div class="abt-wrap">
 
-    <!-- LEFT SIDE -->
+    <!-- LEFT -->
     <div class="abt-left">
+      <div class="abt-img-box">
+        <img src="images/un10.jpg" class="abt-main-img">
 
-      <div class="abt-main-img">
-        <img src="images/doctor-main.jpg" alt="Doctor">
-      </div>
-
-      <div class="abt-team-img">
-        <img src="images/team.jpg" alt="Team">
-      </div>
-
-      <!-- Doctor Card Top -->
-      <div class="abt-card abt-card-top">
-        <img src="images/doctor1.jpg" alt="">
-        <div>
-          <h4>Dr. Barbara</h4>
-          <span>Cardiologist</span>
+        <div class="abt-card abt-card-top">
+          <img src="images/un27.jpg">
+          <div>
+            <h4>Dr. Barbara</h4>
+            <span>Cardiologist</span>
+          </div>
+          <a href="#">Book Now</a>
         </div>
-        <a href="#" class="abt-book-btn">Book Now</a>
-      </div>
 
-      <!-- Doctor Card Bottom -->
-      <div class="abt-card abt-card-bottom">
-        <img src="images/doctor2.jpg" alt="">
-        <div>
-          <h4>Dr. Petersen</h4>
-          <span>Neurologist</span>
+        <img src="images/un9.jpg" class="abt-team-img">
+
+        <div class="abt-card abt-card-bottom">
+          <img src="images/un27.jpg">
+          <div>
+            <h4>Dr. Petersen</h4>
+            <span>Neurologist</span>
+          </div>
+          <a href="#">Book Now</a>
         </div>
-        <a href="#" class="abt-book-btn">Book Now</a>
       </div>
-
     </div>
 
-    <!-- RIGHT SIDE -->
+    <!-- RIGHT -->
     <div class="abt-right">
-      <span class="abt-sub-title">ABOUT HINTON</span>
-
+      <span class="abt-tag">ABOUT HINTON</span>
       <h2>A Comprehensive Directory<br>For Your Health Care</h2>
 
       <p>
-        With a focus on compassionate and personalized treatment we strive to
-        create a welcoming environment where patients feel valued respected and
-        well informed about their health.
+        With a focus on compassionate and personalized treatment we strive
+        to create a welcoming environment.
       </p>
 
-      <!-- Feature 1 -->
-      <div class="abt-feature">
-        <div class="abt-feature-icon">👨‍⚕️</div>
+      <div class="abt-info">
+        <i class="fa-solid fa-user-doctor"></i>
         <div>
           <h4>Patient Centered Care</h4>
-          <p>
-            Our doctors are constantly improving their skills by participating
-            medical conferences and quality improvement.
-          </p>
+          <p>Doctors constantly improve their skills.</p>
         </div>
       </div>
 
-      <!-- Feature 2 -->
-      <div class="abt-feature">
-        <div class="abt-feature-icon">🏥</div>
+      <div class="abt-info">
+        <i class="fa-solid fa-hospital"></i>
         <div>
           <h4>Expertise And Experience</h4>
-          <p>
-            Our doctors are constantly improving their skills by participating
-            medical conferences and quality improvement.
-          </p>
+          <p>High quality medical improvement.</p>
         </div>
       </div>
 
-      <!-- Actions -->
       <div class="abt-actions">
-        <a href="#" class="abt-primary-btn">View More About Us →</a>
-
-        <div class="abt-emergency">
-          <span>Emergency Line</span>
-          <strong>+1 (234) 567 890 43</strong>
+        <a href="#" class="abt-btn">View More About Us →</a>
+        <div class="abt-call">
+          <i class="fa-solid fa-phone"></i>
+          <span>+1 (234) 567 890 43</span>
         </div>
       </div>
-
     </div>
 
   </div>
@@ -205,26 +189,23 @@
       <div class="col-lg-4 col-md-6">
         <div class="doctor-card">
           <div class="doctor-img">
-            <img src="assets/img/doctor-1.jpg" alt="">
-            <div class="img-icons">
-              <span>🔗</span>
-              <span>♡</span>
-            </div>
+            <img src="images/un26.jpg" alt="">
+            
           </div>
 
           <div class="doctor-body">
             <div class="d-flex justify-content-between align-items-center mb-2">
               <span class="doctor-tag">Pathologist</span>
-              <span class="rating">⭐ 5.0</span>
+              <span class="rating">5.0</span>
             </div>
 
             <h5>Dr. Demetrius Wright</h5>
             <p class="degree">MBBS, MD, DM, PhD</p>
-            <p class="location">📍 42 Main Drive Florida 10306</p>
+            <p class="location">42 Main Drive Florida 10306</p>
 
             <div class="doctor-actions">
               <a href="#" class="btn btn-light">Availability →</a>
-              <a href="#" class="book">📞 Book Today</a>
+              <a href="#" class="book">Book Today</a>
             </div>
           </div>
         </div>
@@ -234,26 +215,23 @@
       <div class="col-lg-4 col-md-6">
         <div class="doctor-card active">
           <div class="doctor-img">
-            <img src="assets/img/doctor-2.jpg" alt="">
-            <div class="img-icons">
-              <span>🔗</span>
-              <span>♡</span>
-            </div>
+            <img src="images/un27.jpg" alt="">
+            
           </div>
 
           <div class="doctor-body">
             <div class="d-flex justify-content-between align-items-center mb-2">
               <span class="doctor-tag">Cardiologist</span>
-              <span class="rating">⭐ 5.0</span>
+              <span class="rating">5.0</span>
             </div>
 
             <h5>Dr. Patrick Smith</h5>
             <p class="degree">MBBS, PhD</p>
-            <p class="location">📍 678 Wetmore St, Florida, USA</p>
+            <p class="location">678 Wetmore St, Florida, USA</p>
 
             <div class="doctor-actions">
               <a href="#" class="btn btn-light">Availability →</a>
-              <a href="#" class="book">📞 Book Today</a>
+              <a href="#" class="book">Book Today</a>
             </div>
           </div>
         </div>
@@ -263,26 +241,23 @@
       <div class="col-lg-4 col-md-6">
         <div class="doctor-card">
           <div class="doctor-img">
-            <img src="assets/img/doctor-3.jpg" alt="">
-            <div class="img-icons">
-              <span>🔗</span>
-              <span>♡</span>
-            </div>
+            <img src="images/un23.jpg" alt="">
+          
           </div>
 
           <div class="doctor-body">
             <div class="d-flex justify-content-between align-items-center mb-2">
               <span class="doctor-tag">Neurologist</span>
-              <span class="rating">⭐ 5.0</span>
+              <span class="rating">5.0</span>
             </div>
 
             <h5>Dr. Brenton Ottinger</h5>
             <p class="degree">MBBS, MD, DM, PhD, FCPS</p>
-            <p class="location">📍 201 James St, New York, USA</p>
+            <p class="location">201 James St, New York, USA</p>
 
             <div class="doctor-actions">
               <a href="#" class="btn btn-light">Availability →</a>
-              <a href="#" class="book">📞 Book Today</a>
+              <a href="#" class="book">Book Today</a>
             </div>
           </div>
         </div>
@@ -297,7 +272,7 @@
 <section class="why-choose">
   <div class="container-why-choose">
     <div class="left">
-      <span class="section-tag">WHY CHOOSE HINTON</span>
+      <span class="section-tag">WHY CHOOSE UNITY</span>
       <h2>
         Professional Medical Network<br />
         With Large Directory Listings
@@ -368,11 +343,11 @@
 
     <!-- RIGHT SIDE -->
     <div class="right">
-      <img src="doctor-team.jpg" class="main-img" />
+      <img src="images/un20.jpg" class="main-img" />
 
       <div class="testimonial">
         <div class="profile">
-          <img src="user.jpg" />
+          <img src="images/un19.jpg" />
           <div>
             <h4>Karolyn Basset</h4>
             <span>Businessman</span>
